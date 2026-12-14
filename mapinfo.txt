@@ -288,7 +288,7 @@ Map BADASS30 "$BADASS30"
 {
 	Cluster = 2
 	LevelNum = 30
-	Next = CREDITS
+	Next = fdbecred
 	Sky1 = SKY3
 	Music = D_MAP30
 	Par = 45
