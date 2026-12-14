@@ -22,7 +22,7 @@ Episode OKUPLOK
 {
 	Name = "Okuplok"
 }
-Episode CREDITS
+Episode fdbecred
 {
 	Name = "$CREDITS"
 }
@@ -35,7 +35,7 @@ Map BADASS01 "$BADASS01"
 	Sky1 = SKY1
 	Par = 15
 	Music = D_MAP01
-	DeathSequence = "Deth"
+//	DeathSequence = "Deth"
 	Author = Saver310
 	ResetHealth
 }
@@ -294,9 +294,10 @@ Map BADASS30 "$BADASS30"
 	Par = 45
 	Author = Saver310
 }
-Map CREDITS "$CREDITS"
+Map fdbecred "$CREDITS"
 {
 	Next = endsequence,TheBadassEnd
+	levelnum = 36
 	Sky1 = SKY2
 	Music = D_CREDITS
 	Author = Saver310
@@ -469,12 +470,12 @@ Intermission TheBadassCast
 	{
 		CastClass = "Saver310"
 		CastName = "Saver310"
-		AttackSound = "Missile", 1, "bebech"
+		AttackSound = "Missile", 0, "bebech"
 	}
 	Cast
 	{
-		CastClass = "rostuhan"
-		CastName = "rostuhan"
+		CastClass = "leikaisho"
+		CastName = "leikaisho"
 		AttackSound = "Missile", 1, ""
 	}
 	Cast
@@ -628,5 +629,6 @@ DoomEdNums
 	26032 = "serpentilliondollars"
 	26033 = "FiveHundredBullets"
 	26034 = "DeathsheadFigurine"
+	26035 = "tripiss"
 	32420 = "Convicts"
 }

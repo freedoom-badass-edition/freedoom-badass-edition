@@ -1,7 +1,7 @@
 [enu default] 
 
 GOTDSFDCSHOTGUN = "Got the DSFDC shotgun!";
-GOTOVERCHARGEDMINIGUN = "Got the minigun! Something is off...";
+GOTOVERCHARGEDMINIGUN = "Got the minigun?";
 GOTDUPERSHOTGUN = "Got the Duper Shotgun!";
 GOTCOCAINE = "Cocaine!";
 GOTSAWSAW = "Got the SawSaw!";
@@ -12,8 +12,11 @@ GOTMARINELAUNCHER = "Got the fucket launcher!";
 GOTMARINE = "Picked up a fucket.";
 GOTMARINEBOX = "Picked up a chonk fucket.";
 STEPPEDNUCLEARFUCKET = "You stepped on a nuclear fucket.";
-GOTHARNAS = "Picked up a Harnaś.";
-GOTKARPACKIE = "Picked up a Karpackie.";
+GOTHARNASCAN = "Drank a Harnaś Puszka.";
+GOTHARNASBOTL = "Drank a Harnaś.";
+GOTHARNAS6PAK = "Drank a Harnaś Czteropak.";
+GOTHARNAS6PAKNEED = "Drank a Harnaś Czteropak. Never give up!";
+GOTKARPACKIE = "Drank a Karpackie.";
 
 TAG_DSFDCSHOTGUN = "DSFDC Shotgun";
 TAG_OVERCHARGEDMINIGUN = "Overcharged Minigun";
@@ -30,13 +33,14 @@ OB_SINGULARBULLET = "%o got shot up by a fist and a bullet.";
 OB_SAWSAW = "%o was grinded up by %k's SawSaw.";
 OB_CORPSE = "%o rode %k's corpse.";
 OB_CORPSEBOOM = "%o got blown up by a corpse.";
-OB_TESTICLE = "%o had his testicles tickled by %k.";
+OB_TESTICLE = "%o had %p testicles tickled by %k.";
 OB_NUKE = "%o got atomized.";
 OB_NUKE_TRIPOD = "%o got atomized by The Nuker.";
 OB_DUPERSHOTGUN = "%o was eviscerated by %k's Duper Shotgun.";
-OB_CONVICTS = "%o went guru.";
+OB_CONVICTS = "%o was hole-in-abdomen'd by some escaped convicts.";
 OB_KARPACKIE = "%o drank a Karpackie.";
 OB_SBFKAG = "%o was eviscerated and vaporized by %k.";
+OB_TRIPISS = "%o was watersported by the Assault Tripiss.";
 
 SKILL_ASS = "I'm Ass";
 SKILL_BAD = "I'm Bad";
@@ -55,7 +59,7 @@ VARIETY_SURE = "This difficulty replaces some of the\n"
 "\n"
 "Do you really want to experience agony?";
 SKILL_ERECTVARIETY = "Infertile Variety";
-ERECTVARIETY_SURE = "Abandon hope all ye who enter here.";
+ERECTVARIETY_SURE = "Abandon all hope, ye who enter here.";
 
 BADASS01 = "Hydroelectronic Plant";
 BADASS02 = "I eat the concrete from the sidewalk";

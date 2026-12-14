@@ -34,10 +34,14 @@ gib	dsslop
 pong "sounds/misc/dspong.wav"
 convicts/death "sounds/misc/dsguruxp.wav"
 nuke "sounds/misc/dsnukexp.wav"
+bigtimmy/death "sounds/DSBTDETH.wav"
 
 $random menu/quit {Sraka bebech sailor/raise wolfss/sight wolfss/death door/break misc/secret rozjebaneszklo hostage/pain karpackie vent/break IWANT3BIGMAC cocaine/pickup vending/decline}
 $random badass/gibbed {gib gib gib gib gib gib gib gib oldgib oldgib Sraka}
 $limit misc/gibbed 0
+%limit gib 0
+%limit oldgib 0
+%limit Sraka 0
 $alias misc/gibbed badass/gibbed
 
 // glass
