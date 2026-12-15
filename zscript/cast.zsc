@@ -85,10 +85,10 @@ CLASS Saver310 : ACTOR {
 			CRED AAAAAAAA 2 A_Chase;
 			Loop;
 		Missile:
-			CRED A 0;
+			CRED A 210;
 			goto see;
 		Death:
-			CRED A 60;
+			CRED A 1;
 			Stop;
 	}
 }
@@ -103,10 +103,10 @@ CLASS leikaisho : ACTOR {
 			CRED BBBBBBBB 2 A_Chase;
 			Loop;
 		Missile:
-			CRED B 0;
+			CRED B 140;
 			goto see;
 		Death:
-			CRED B 60;
+			CRED B 1;
 			Stop;
 	}
 }
@@ -121,10 +121,10 @@ CLASS SmekkyBoy : ACTOR {
 			CRED CCCCCCCC 2 A_Chase;
 			loop;
 		Missile:
-			CRED C 0;
+			CRED C 140;
 			goto see;
 		Death:
-			CRED C 60;
+			CRED C 1;
 			Stop;
 	}
 }
@@ -139,10 +139,10 @@ CLASS blitzdoughnuts : ACTOR {
 			CRED DDDDDDDD 2 A_Chase;
 			loop;
 		Missile:
-			CRED D 0;
+			CRED D 140;
 			goto see;
 		Death:
-			CRED D 60;
+			CRED D 1;
 			Stop;
 	}
 }
@@ -157,10 +157,10 @@ CLASS Dari : ACTOR {
 			CRED EEEEEEEE 2 A_Chase;
 			loop;
 		Missile:
-			CRED E 0;
+			CRED E 140;
 			goto see;
 		Death:
-			CRED E 60;
+			CRED E 1;
 			Stop;
 	}
 }
@@ -175,10 +175,10 @@ CLASS Morris : ACTOR {
 			CRED FFFFFFFF 2 A_Chase;
 			loop;
 		Missile:
-			CRED F 0;
+			CRED F 140;
 			goto see;
 		Death:
-			CRED F 60;
+			CRED F 1;
 			Stop;
 	}
 }
@@ -193,10 +193,10 @@ CLASS CmosTheBattery : ACTOR {
 			CRED GGGGGGGG 2 A_Chase;
 			loop;
 		Missile:
-			CRED G 0;
+			CRED G 140;
 			goto see;
 		Death:
-			CRED G 60;
+			CRED G 1;
 			Stop;
 	}
 }
