@@ -720,7 +720,7 @@ CLASS ImpactFucket : Rocket {
 			PLAY N 1 Bright;
 			Loop;
 		Death:
-			DEBI L 0 {
+			PLAY n 0 {
 				A_Explode(192,192,damagetype:"fucket");
 				A_SetScale(1.25);
 				A_Quake(2,8,0,400);
@@ -1279,8 +1279,9 @@ CLASS FucketGrenadeGravity : Fucket {
 	States
 	{
 		Spawn:
-			DEBI L 140;
-			GoTo Death;
+			PLAY n 140;
+			PLAY N 0 explodemissile();
+			loop;
 		Death:
 			PLAY W 0
 			{
@@ -1302,11 +1303,15 @@ CLASS FucketGrenadeCombo : Fucket {
 }
 
 CLASS NuclearFucketGrenadeGravity : FucketGrenadeGravity { 
+	default {
+		translation "112:127=176:191";
+	}
 	States
 	{
 		Spawn:
-			DEBI M 140;
-			GoTo Death;
+			PLAY n 140;
+			PLAY N 0 explodemissile();
+			loop;
 		Death:
 			PLAY W 0 Bright A_SpawnItemEx("NuclearFucketGrenadeExplosion");
 			PLAY W 0 A_Scream;
