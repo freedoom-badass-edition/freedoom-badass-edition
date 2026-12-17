@@ -82,31 +82,31 @@ CLASS Saver310 : ACTOR {
 	States
 	{
 		See:
-			CRED A 2 A_Chase;
-			Goto Missile;
+			CRED AAAAAAAA 2 A_Chase;
+			Loop;
 		Missile:
-			CRED A 0;
-			Goto Death;
+			CRED A 210;
+			goto see;
 		Death:
-			CRED A 60;
+			CRED A 1;
 			Stop;
 	}
 }
 
-CLASS rostuhan : ACTOR { 
+CLASS leikaisho : ACTOR { 
 	Default {
 		
 	}
 	States
 	{
 		See:
-			CRED B 2 A_Chase;
-			Goto Missile;
+			CRED BBBBBBBB 2 A_Chase;
+			Loop;
 		Missile:
-			CRED B 0;
-			Goto Death;
+			CRED B 140;
+			goto see;
 		Death:
-			CRED B 60;
+			CRED B 1;
 			Stop;
 	}
 }
@@ -118,13 +118,13 @@ CLASS SmekkyBoy : ACTOR {
 	States
 	{
 		See:
-			CRED C 2 A_Chase;
-			Goto Missile;
+			CRED CCCCCCCC 2 A_Chase;
+			loop;
 		Missile:
-			CRED C 0;
-			Goto Death;
+			CRED C 140;
+			goto see;
 		Death:
-			CRED C 60;
+			CRED C 1;
 			Stop;
 	}
 }
@@ -136,13 +136,13 @@ CLASS blitzdoughnuts : ACTOR {
 	States
 	{
 		See:
-			CRED D 2 A_Chase;
-			Goto Missile;
+			CRED DDDDDDDD 2 A_Chase;
+			loop;
 		Missile:
-			CRED D 0;
-			Goto Death;
+			CRED D 140;
+			goto see;
 		Death:
-			CRED D 60;
+			CRED D 1;
 			Stop;
 	}
 }
@@ -154,13 +154,13 @@ CLASS Dari : ACTOR {
 	States
 	{
 		See:
-			CRED E 2 A_Chase;
-			Goto Missile;
+			CRED EEEEEEEE 2 A_Chase;
+			loop;
 		Missile:
-			CRED E 0;
-			Goto Death;
+			CRED E 140;
+			goto see;
 		Death:
-			CRED E 60;
+			CRED E 1;
 			Stop;
 	}
 }
@@ -172,13 +172,13 @@ CLASS Morris : ACTOR {
 	States
 	{
 		See:
-			CRED F 2 A_Chase;
-			Goto Missile;
+			CRED FFFFFFFF 2 A_Chase;
+			loop;
 		Missile:
-			CRED F 0;
-			Goto Death;
+			CRED F 140;
+			goto see;
 		Death:
-			CRED F 60;
+			CRED F 1;
 			Stop;
 	}
 }
@@ -190,13 +190,13 @@ CLASS CmosTheBattery : ACTOR {
 	States
 	{
 		See:
-			CRED G 2 A_Chase;
-			Goto Missile;
+			CRED GGGGGGGG 2 A_Chase;
+			loop;
 		Missile:
-			CRED G 0;
-			Goto Death;
+			CRED G 140;
+			goto see;
 		Death:
-			CRED G 60;
+			CRED G 1;
 			Stop;
 	}
 }
