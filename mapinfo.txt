@@ -35,7 +35,7 @@ Map BADASS01 "$BADASS01"
 	Sky1 = SKY1
 	Par = 15
 	Music = D_MAP01
-//	DeathSequence = "Deth"
+	DeathSequence = "Deth"
 	Author = Saver310
 	ResetHealth
 }
