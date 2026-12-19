@@ -32,9 +32,9 @@ CLASS DumbassShitFuckDickCockShotgun : Shotgun replaces Shotgun {
 				}
 			    A_StartSound("weapons/sshotf", CHAN_WEAPON);
 			    A_GunFlash();
-			    A_Recoil(80);
+			    A_Recoil(80*fdbe_recoil);
 			}
-			SHTS A 1 A_SetPitch(pitch-5);
+			SHTS A 1 A_SetPitch(pitch-(5*fdbe_muzzle));
 			SHTS AAAB 1; //A_SetPitch(pitch+1);
 			SHTS B 0
 			{
@@ -45,9 +45,9 @@ CLASS DumbassShitFuckDickCockShotgun : Shotgun replaces Shotgun {
 				}
 			    A_StartSound("weapons/sshotf", CHAN_WEAPON);
 			    A_GunFlash();
-			    A_Recoil(40);
+			    A_Recoil(40*fdbe_recoil);
 			}
-			SHTS B 1 A_SetPitch(pitch-5);
+			SHTS B 1 A_SetPitch(pitch-(5*fdbe_muzzle));
 			SHTS BBCC 1; //A_SetPitch(pitch+1);
 			SHTS C 0
 			{
@@ -77,9 +77,9 @@ CLASS DumbassShitFuckDickCockShotgun : Shotgun replaces Shotgun {
 				}
 			    A_StartSound("weapons/sshotf", CHAN_WEAPON);
 			    A_GunFlash();
-			    A_Recoil(80);
+			    A_Recoil(80*fdbe_recoil);
 			}
-			SHTS A 1 A_SetPitch(pitch-5);
+			SHTS A 1 A_SetPitch(pitch-(5*fdbe_muzzle));
 			SHTS AAAB 1; //A_SetPitch(pitch+1);
 			SHTS B 0
 			{
@@ -90,9 +90,9 @@ CLASS DumbassShitFuckDickCockShotgun : Shotgun replaces Shotgun {
 				}
 			    A_StartSound("weapons/sshotf", CHAN_WEAPON);
 			    A_GunFlash();
-			    A_Recoil(40);
+			    A_Recoil(40*fdbe_recoil);
 			}
-			SHTS B 1 A_SetPitch(pitch-5);
+			SHTS B 1 A_SetPitch(pitch-(5*fdbe_muzzle));
 			SHTS BBCC 1; //A_SetPitch(pitch+1);
 			SHTS C 0
 			{
@@ -116,11 +116,14 @@ CLASS DumbassShitFuckDickCockShotgun : Shotgun replaces Shotgun {
 			SHTG A 0 A_JumpIfInventory("PowerCocaine", 1, "FireSailorCocaine");
 			SHTG A 2
 			{
-			  A_FireBullets (5.6,5.6,10,random(7,11),"BulletPuff",FBF_USEAMMO|FBF_NORANDOM);
-			  A_StartSound("weapons/autoshotgun", CHAN_WEAPON);
-			  A_GunFlash();
-			  A_WeaponOffset(0.0, 48.0, WOF_INTERPOLATE);
-			  A_Recoil(5);
+				A_FireBullets (5.6,5.6,0,random(9,12),"BulletPuff",FBF_USEAMMO|FBF_NORANDOM);
+				for (int i=0;i<8;i++) {
+					A_FireBullets (5.6,5.6,-1,random(9,12),"BulletPuff",FBF_NORANDOM);
+				}
+				A_StartSound("weapons/autoshotgun", CHAN_WEAPON);
+				A_GunFlash();
+				A_WeaponOffset(0.0, 48.0, WOF_INTERPOLATE);
+				A_Recoil(5*fdbe_recoil);
 			}
 			SHTG A 2 A_WeaponOffset(0.0, 44.0, WOF_INTERPOLATE);
 			SHTG A 2 A_WeaponOffset(0.0, 36.0, WOF_INTERPOLATE);
@@ -129,11 +132,14 @@ CLASS DumbassShitFuckDickCockShotgun : Shotgun replaces Shotgun {
 		FireSailorCocaine:
 			SHTG A 2
 			{
-			  A_FireBullets (5.6,5.6,20,random(21,33),"BulletPuff",FBF_USEAMMO|FBF_NORANDOM);
-			  A_StartSound("weapons/m3", CHAN_WEAPON);
-			  A_GunFlash();
-			  A_WeaponOffset(0.0, 56.0, WOF_INTERPOLATE);
-			  A_Recoil(10);
+				A_FireBullets (5.6,5.6,0,random(27,36),"BulletPuff",FBF_USEAMMO|FBF_NORANDOM);
+				for (int i=0;i<18;i++) {
+					A_FireBullets (5.6,5.6,-1,random(27,36),"BulletPuff",FBF_NORANDOM);
+				}
+				A_StartSound("weapons/m3", CHAN_WEAPON);
+				A_GunFlash();
+				A_WeaponOffset(0.0, 56.0, WOF_INTERPOLATE);
+				A_Recoil(10*fdbe_recoil);
 			}
 			SHTG A 2 A_WeaponOffset(0.0, 52.0, WOF_INTERPOLATE);
 			SHTG A 2 A_WeaponOffset(0.0, 36.0, WOF_INTERPOLATE);
@@ -184,7 +190,7 @@ CLASS SmallButPackingChaingun : Chaingun replaces Chaingun {
 			CHGG AB 2
 			{
 			    A_FireBullets(7, 2.8, 12, random(24,36), "BulletPuff", FBF_USEAMMO|FBF_NORANDOM);
-			    A_Recoil(2);
+			    A_Recoil(2*fdbe_recoil);
 			    A_StartSound("weapons/m249", CHAN_WEAPON);
 			}
 			CHGG ABABABAB 2 A_ReFire;
@@ -196,7 +202,7 @@ CLASS SmallButPackingChaingun : Chaingun replaces Chaingun {
 			CHGG AB 1
 			{
 			    A_FireBullets(10.5, 4.2, 24, random(80,200), "BulletPuff", FBF_USEAMMO|FBF_NORANDOM);
-			    A_Recoil(4);
+			    A_Recoil(4*fdbe_recoil);
 			    A_StartSound("weapons/m249", CHAN_WEAPON);
 			}
 			CHGG ABABABAB 1 A_ReFire;
@@ -376,9 +382,9 @@ CLASS DuperShotgun : SuperShotgun replaces SuperShotgun {
 			    A_FireBullets (12, 7, 48, 75, "BulletPuff", FBF_USEAMMO|FBF_NORANDOM);
 			    A_StartSound ("weapons/sshotf", CHAN_WEAPON);
 			    A_GunFlash();
-			    A_Recoil(160);
+			    A_Recoil(160*fdbe_recoil);
 			}
-			SHT2 A 1 A_SetPitch(pitch-40);
+			SHT2 A 1 A_SetPitch(pitch-(40*fdbe_muzzle));
 			SHT2 AAAAAA 1; //A_SetPitch(pitch+6);
 			SHT2 B 3;
 			SHT2 C 3 A_CheckReload;
@@ -406,9 +412,9 @@ CLASS DuperShotgun : SuperShotgun replaces SuperShotgun {
 			    A_FireBullets (12, 7, 96, 150, "BulletPuff", FBF_USEAMMO|FBF_NORANDOM);
 			    A_StartSound ("weapons/sshotf", CHAN_WEAPON);
 			    A_GunFlash();
-			    A_Recoil(160);
+			    A_Recoil(160*fdbe_recoil);
 			}
-			SHT2 A 1 A_SetPitch(pitch-40);
+			SHT2 A 1 A_SetPitch(pitch-(40*fdbe_muzzle));
 			SHT2 AAAAAA 1; //A_SetPitch(pitch+6);
 			SHT2 B 2;
 			SHT2 C 2 A_CheckReload;
@@ -438,9 +444,9 @@ CLASS DuperShotgun : SuperShotgun replaces SuperShotgun {
 			    A_FireBullets (32, 24, 112, 75, "BulletPuff", FBF_USEAMMO|FBF_NORANDOM);
 			    A_StartSound ("weapons/sshotf", CHAN_WEAPON);
 			    A_GunFlash();
-			    A_Recoil(320);
+			    A_Recoil(320*fdbe_recoil);
 			}
-			SHD2 A 1 A_SetPitch(pitch-60);
+			SHD2 A 1 A_SetPitch(pitch-(60*fdbe_muzzle));
 			SHD2 AAFFFAAAAA 1; //A_SetPitch(pitch+6);
 			SHD2 ABC 2;
 			SHT2 C 4 A_CheckReload;
@@ -481,9 +487,9 @@ CLASS DuperShotgun : SuperShotgun replaces SuperShotgun {
 			    A_FireBullets (32, 24, 224, 150, "BulletPuff");
 			    A_StartSound ("weapons/sshotf", CHAN_WEAPON);
 			    A_GunFlash();
-			    A_Recoil(320);
+			    A_Recoil(320*fdbe_recoil);
 			}
-			SHD2 A 1 A_SetPitch(pitch-60);
+			SHD2 A 1 A_SetPitch(pitch-(60*fdbe_muzzle));
 			SHD2 AFAA 1; //A_SetPitch(pitch+12);
 			SHD2 ABCD 1;
 			SHT2 C 2 A_CheckReload;
@@ -549,9 +555,6 @@ CLASS Cocaine : PowerupGiver replaces Berserk {
 	{
 		Spawn:
 			PSTR A -1;
-			Stop;
-		Pickup:
-			TNT1 A 0 HealThing(150, 2500);
 			Stop;
 	}
 }
@@ -628,12 +631,12 @@ CLASS SawSaw : Chainsaw replaces Chainsaw {
 		Looper:
 			SAWG A 1
 			{
-				A_Recoil(-5);
+				A_Recoil(-5*fdbe_recoil);
 				A_Saw("","misc/gibbed",100);
 			}
 			SAWG B 1
 			{
-				A_Recoil(-5);
+				A_Recoil(-5*fdbe_recoil);
 				A_Saw("","misc/gibbed",100);
 			}
 			SAWG B 0
@@ -897,13 +900,15 @@ CLASS BCG9000 : BFG9000 replaces BFG9000 {
 			    A_FireBullets (64, 48, 160, random(25,100),"BulletPuff", FBF_USEAMMO|FBF_NORANDOM);
 			    A_StartSound("Sraka",CHAN_AUTO,CHANF_DEFAULT,1.0,ATTN_NORM,0.75);
 			    A_GunFlash();
-			    A_Recoil(320);
+			    A_Recoil(320*fdbe_recoil);
                 A_RailAttack(random(1000,2000),0,false);
+				A_FireProjectile("BFGBall", -30, false);
 				A_FireProjectile("BFGBall", -15, false);
 				A_FireProjectile("BFGBall", 0, false);
 				A_FireProjectile("BFGBall", 15, false);
+				A_FireProjectile("BFGBall", 30, false);
 			}
-			BFGG BBBBBBBBBBBBBBBBBBBB 0
+			BFGG BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB 0
 			{
 				A_FireProjectile("BCGPlasmaBall",random(-75,75),false,0,0,0,random(-22.5,22.5));
 				A_FireProjectile("BCGPlasmaBall",random(-45,45),false,0,0,0,random(-15,15));	
@@ -922,8 +927,9 @@ CLASS BCG9000 : BFG9000 replaces BFG9000 {
 			    A_FireBullets (96, 64, 320, random(100,400),"BulletPuff", FBF_USEAMMO|FBF_NORANDOM);
 			    A_StartSound("Sraka",CHAN_AUTO,CHANF_DEFAULT,1.0,ATTN_NORM,0.75);
 			    A_GunFlash();
-			    A_Recoil(320);
+			    A_Recoil(320*fdbe_recoil);
                 A_RailAttack(random(4000,8000),0,false);
+				A_FireProjectile("BFGBall", -60, false);
 				A_FireProjectile("BFGBall", -45, false);
 				A_FireProjectile("BFGBall", -30, false);
 				A_FireProjectile("BFGBall", -15, false);
@@ -931,8 +937,9 @@ CLASS BCG9000 : BFG9000 replaces BFG9000 {
 				A_FireProjectile("BFGBall", 15, false);
 				A_FireProjectile("BFGBall", 30, false);
 				A_FireProjectile("BFGBall", 45, false);
+				A_FireProjectile("BFGBall", 60, false);
 			}
-			BFGG BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB 0
+			BFGG BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB 0
 			{
 				A_FireProjectile("BCGPlasmaBall",random(-75,75),false,0,0,0,random(-22.5,22.5));
 				A_FireProjectile("BCGPlasmaBall",random(-45,45),false,0,0,0,random(-15,15));	
