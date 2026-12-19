@@ -329,13 +329,7 @@ Map BADASS33 "Boring Test Map" {
 	Music = D_RUNNIN
 	Author = Saver310
 }
-Map BADASS86 "Bad*ss Apple" {
-	LevelNum = 86
-	Next = BADASS28
-	SecretNext = BADASS28
-	Music = D_APPLE
-	Author = rostuhan
-}
+
 Map TESTICLE "$TESTICLE" {
 	Next = endsequence,TESTICLESEnd
 	Sky1 = SKY3
