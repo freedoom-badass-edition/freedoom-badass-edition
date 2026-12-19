@@ -1,0 +1,22 @@
+AddOptionMenu "OptionsMenu"
+{
+	StaticText ""
+	Submenu "$FDBEOPTION", "BadassOptionMenu"
+	StaticText ""
+}
+
+AddOptionMenu "OptionsMenuSimple"
+{
+	StaticText ""
+	Submenu "$FDBEOPTION", "BadassOptionMenu"
+	StaticText ""
+}
+
+OptionMenu "BadassOptionMenu"
+{
+	Class "optionmenu"
+	Title "$FDBEOPTION"
+	Position -32
+	Slider "$RECOILMUL", "fdbe_recoil", 0, 1.5, 0.1, 1
+	Slider "$MUZZLEMUL", "fdbe_muzzle", 0, 1.5, 0.1, 1
+}

@@ -1,0 +1,2 @@
+server float fdbe_muzzle = 0.5;
+server float fdbe_recoil = 0.5;

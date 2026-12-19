@@ -60,6 +60,9 @@ VARIETY_SURE = "This difficulty replaces some of the\n"
 "Do you really want to experience agony?";
 SKILL_ERECTVARIETY = "Infertile Variety";
 ERECTVARIETY_SURE = "Abandon all hope, ye who enter here.";
+FDBEOPTION = "Bad*ss Options";
+RECOILMUL = "Recoil multiplier";
+MUZZLEMUL = "Muzzle climb multiplier";
 
 BADASS01 = "Hydroelectronic Plant";
 BADASS02 = "I eat the concrete from the sidewalk";
