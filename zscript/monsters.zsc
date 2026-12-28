@@ -1,7 +1,8 @@
 // xdeath replacements
 CLASS CorpseTosser : Cyberdemon replaces Cyberdemon { 
 	Default {
-		Tag "Corpse Tosser";
+		Tag "$TAG_TOSSER";
+		obituary "$OB_TOSSER";
 	}
 	States
 	{
@@ -15,9 +16,9 @@ CLASS CorpseTosser : Cyberdemon replaces Cyberdemon {
 }
 
 CLASS Trilobite : Cacodemon replaces Cacodemon { 
-	Default {
+	/*Default {
 		Tag "Trilobite";	
-	}
+	}*/
 	States
 	{
 		XDeath:
@@ -33,7 +34,8 @@ CLASS Trilobite : Cacodemon replaces Cacodemon {
 // custom monsters
 CLASS FucketSpawnLocation : PainElemental { // 26016 
 	Default {		
-		Tag "Fucket Spawner";
+		Tag "$TAG_FUCKETER";
+		obituary "$OB_FUCKETER";
 	}
 	States 
 	{
@@ -65,8 +67,8 @@ CLASS FucketSpawnLocation : PainElemental { // 26016
 CLASS TheNuker : Cyberdemon  { //26017
 	Default {
 		
-		Obituary "$OB_NUKE_TRIPOD";
-		Tag "The Nuker";
+		Obituary "$OB_NUKER";
+		Tag "$TAG_NUKER";
 	}
 	States
 	{
@@ -132,13 +134,13 @@ CLASS TechnoSpiderDriver : SpiderMastermind { // 26019
 
 CLASS DriverSailor : WolfensteinSS  { //26020
 	Default {
-		
 		Health 100;
 		Speed 12;
 		PainChance 200;
 		ReactionTime 2;
 		Dropitem "ClipBox";
-		Tag "Tough Sailor";
+		Tag "$TAG_TOUGH";
+		obituary "$OB_TOUGH";
 	}
 	States
 	{
@@ -156,7 +158,7 @@ CLASS DriverSailor : WolfensteinSS  { //26020
 			SSWV H 1;
 			SSWV H 2 A_Pain;
 			Goto See;
-		Death:
+		/*Death:
 			SSWV N 0;
 			Goto XDeath;
 		XDeath:
@@ -166,7 +168,7 @@ CLASS DriverSailor : WolfensteinSS  { //26020
 			SSWV P 5 A_NoBlocking;
 			SSWV QRSTU 5;
 			SSWV V -1;
-			Stop;
+			Stop;*/
 		Raise:
 			SSWV V 2 A_StartSound("sailor/raise");
 			SSWV UTSRQPON 2;
@@ -175,12 +177,12 @@ CLASS DriverSailor : WolfensteinSS  { //26020
 }
 
 CLASS FakeDeathSailor : WolfensteinSS  { //26021
-	Default {
-		
+	Default {		
 		GibHealth 30;
 		DropItem "";
 		ReactionTime 2;
-		Tag "Fake Death Sailor";
+		Tag "$TAG_FEIGNER";
+		Obituary "$OB_FEIGNER";
 	}
 	States
 	{
@@ -243,7 +245,7 @@ CLASS Convicts : ACTOR { //32420
 		Monster;
 		DropItem "ClipBox";
 		DeathSound "convicts/death";
-		tag "escaped convicts";
+		tag "$TAG_CONVICTS";
 	}
 	States
 	{
@@ -705,9 +707,10 @@ CLASS Timmy : Revenant {
 		Height 120;
 		Radius 64;
 		Speed 25;
-		Tag "Big Timmy";
+		Tag "$TAG_TIMMY";
 		health 18000;
 		deathsound "bigtimmy/death";
+		obituary "$OB_TIMMY";
 		mass 2222;
 		+boss
 	}
@@ -801,6 +804,7 @@ class tripiss : corpsetosser
 		height 220;
 		deathsound "bigtimmy/death";
 		obituary "$OB_TRIPISS";
+		tag "$TAG_TRIPISS";
 		mass 2222;
 	}
 	states {
@@ -866,7 +870,7 @@ class UnHomerTracer : Actor
 		Radius 11;
 		Height 8;
 		Speed 40;
-		Damage 30;
+		Damagefunction 45;
 		Projectile;
 		+RANDOMIZE
 		+ZDOOMTRANS
