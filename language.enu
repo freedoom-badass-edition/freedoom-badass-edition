@@ -34,13 +34,29 @@ OB_SAWSAW = "%o was grinded up by %k's SawSaw.";
 OB_CORPSE = "%o rode %k's corpse.";
 OB_CORPSEBOOM = "%o got blown up by a corpse.";
 OB_TESTICLE = "%o had %p testicles tickled by %k.";
-OB_NUKE = "%o got atomized.";
-OB_NUKE_TRIPOD = "%o got atomized by The Nuker.";
+OB_NUKE = "%o was atomized.";
 OB_DUPERSHOTGUN = "%o was eviscerated by %k's Duper Shotgun.";
-OB_CONVICTS = "%o was hole-in-abdomen'd by some escaped convicts.";
-OB_KARPACKIE = "%o drank a Karpackie.";
 OB_SBFKAG = "%o was eviscerated and vaporized by %k.";
+
+TAG_TOSSER = "corpse tosser";
+TAG_FUCKETER = "fucket spawn location";
+TAG_NUKER = "nuker tripod";
+TAG_TRIPISS = "Assault Tripiss";
+TAG_TIMMY = "Big Timmy";
+TAG_CONVICTS = "escaped convicts";
+TAG_TOUGH = "tough sailor";
+TAG_FEIGNER = "death feigning sailor";
+
 OB_TRIPISS = "%o was watersported by the Assault Tripiss.";
+OB_TIMMY = "%o was subject to Japanese stereotype hell.";
+OB_FUCKETER = "%o rode a fucket spawn location's corpse.";
+OB_TOSSER = "%o was pelted to death by a corpse tosser.";
+OB_NUKER = "%o was atomized by a nuker tripod.";
+OB_CONVICTS = "%o was hole-in-abdomen'd by some escaped convicts.";
+OB_TOUGH = "%o was turned into Mahón cheese by a tough sailor."; // mahon cheese doesn't even have that many holes in it but shutup
+OB_FEIGNER = "%o thought that sailor should've died already.";
+
+OB_KARPACKIE = "%o drank a Karpackie.";
 
 SKILL_ASS = "I'm Ass";
 SKILL_BAD = "I'm Bad";
@@ -123,6 +139,7 @@ ENDTEXT =
 TESTICLETEXT =
 	"After nuking everything you press the switch.\n"
 	"After that you suddenly die\n"
+	"\n"
 	"THE BAD*SS END.";
 
 BD06_1 = "The \"elsewhere\" is right next to you, you dunce.";
