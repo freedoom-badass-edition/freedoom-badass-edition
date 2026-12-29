@@ -154,7 +154,6 @@ CLASS Karpackie : CustomInventory
 		Inventory.PickupMessage "$GOTKARPACKIE";
 		Inventory.PickupSound "harnas/pickup";
 		Radius 10;
-		
 	}
 	States 
 	{
