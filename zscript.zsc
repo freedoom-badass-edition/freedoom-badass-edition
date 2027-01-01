@@ -161,7 +161,9 @@ CLASS Karpackie : CustomInventory
 		KARP A -1;
 		Loop;
 	use:
-		KARP A 1 A_SpawnItemEx("KarpackieEksplozja");
+		/*  this doesn't let karpackie.wav play as intended but the alternative is breaking
+			the death sounds of gameplay mod classes so you'll need to live with that */
+		KARP A 1 A_DamageSelf(min(health,400));
 		stop;
 	}
 }
