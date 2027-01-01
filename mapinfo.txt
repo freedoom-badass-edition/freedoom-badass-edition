@@ -159,7 +159,7 @@ Map BADASS12 "$BADASS12"
 	Par = 120
 	Author = rostuhan
 	ResetHealth 
-	//ResetInventory
+	ResetInventory
 }
 Map BADASS13 "$BADASS13"
 {
